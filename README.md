@@ -256,6 +256,15 @@ APLO includes multiple innovations:
 | Self-Healing | Basic | Autonomous | **Space-grade** |
 | Target | General AI | Deep space | **Mission-critical** |
 
+## Position Layer
+
+The dimensional reading behind the glyph table above, one glyph per dimension from 0D to 7D, rests on a position
+stated elsewhere. [aevov/philosophy-of-intelligence](https://github.com/aevov/philosophy-of-intelligence) publishes that position as seven papers, with an attribution record
+naming Ifá cosmology as the root, and the same papers are rendered as pages on
+[spaces/wpwakanda/philosophy-of-intelligence](https://huggingface.co/spaces/wpwakanda/philosophy-of-intelligence).
+[aevov/physics-of-intelligence](https://github.com/aevov/physics-of-intelligence) states the conditions that make such a claim checkable. APLO states an
+encoding and a set of mission profiles, and adds no premise to that position.
+
 ## 📚 Learn More
 
 - **Technical Spec**: `APLO_Technical_Specification.md`
